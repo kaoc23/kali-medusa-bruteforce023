@@ -24,7 +24,7 @@ Todos os testes foram feitos em ambiente isolado e controlado.
 **O que foi feito:** preparei uma lista de usuários e uma lista de senhas, e configurei o Medusa para testar as combinações contra o serviço FTP do Metasploitable 2 até encontrar uma credencial válida.
 
 
-![Ataque FTP](images/02-ftp.png)
+![Ataque FTP](images/imagens/images/ftp.png)
 
 
 ## Ataque de força bruta em formulário web (DVWA)
